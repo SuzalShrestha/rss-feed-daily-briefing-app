@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+
+# Logs
+briefing.log
+briefing.error.log
+
+# Output files
+daily-briefing/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+*.swp
